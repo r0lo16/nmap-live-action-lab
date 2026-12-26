@@ -1,0 +1,6 @@
+admin
+login
+backup
+secret
+panel
+dashboard

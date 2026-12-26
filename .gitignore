@@ -1,0 +1,6 @@
+odpowiedzi.txt
+raport_*
+*.nmap
+*.xml
+*.gnmap
+nginx_conf/.htpasswd
